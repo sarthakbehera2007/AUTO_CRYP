@@ -1,0 +1,4 @@
+{
+  "name": "base64-hex-url",
+  "operations": ["base64", "hex", "url"]
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cryptoauto"
+version = "1.0.0"
+description = "Offline-first cryptography, encoding, and cryptanalysis toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "rich>=13.0",
+  "cryptography>=41",
+]
+
+[project.scripts]
+cryptoauto = "cryptoauto.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cryptoauto*"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
